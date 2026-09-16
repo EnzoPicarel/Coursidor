@@ -7,8 +7,11 @@
     <a href="#-getting-started"><strong>Get Started »</strong></a>
   </p>
   
-  ![CI Status](https://img.shields.io/badge/build-passing-brightgreen)
-  ![License](https://img.shields.io/badge/license-MIT-blue)
+  <p align="center">
+    <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat&amp;logo=c&amp;logoColor=black">
+    <img alt="GSL" src="https://img.shields.io/badge/GSL-00599C?style=flat&amp;logoColor=white">
+    <img alt="A* Pathfinding" src="https://img.shields.io/badge/A%2A%20Pathfinding-7C3AED?style=flat&amp;logoColor=white">
+  </p>
 </div>
 
 ## 🔍 About The Project
